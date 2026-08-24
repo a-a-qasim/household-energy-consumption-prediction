@@ -1,0 +1,4 @@
+Model,MAE (kW),RMSE (kW),R² Score
+Naive Baseline,0.3808,0.5894,0.3447
+Linear Regression,0.2155,0.2885,0.843
+Random Forest,0.166,0.2465,0.8854
