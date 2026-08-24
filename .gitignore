@@ -18,3 +18,8 @@ __pycache__/
 # OS generated files
 .DS_Store
 Thumbs.db
+# Large dataset
+data/raw/household_power_consumption.txt
+
+# Large trained model
+models/random_forest_model.pkl
